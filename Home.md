@@ -10,5 +10,5 @@ Remember to insert uSD card before start.
 ### Working.
   Currently I connect it to Smarthome gateway. After enable debug of gateway.
   Here is result.
- 
-
+ ![](https://c2.staticflickr.com/8/7355/27030823013_881b8bc7ef_b_d.jpg)
+![The wall after many plug and play the testing](https://c2.staticflickr.com/8/7351/27566664851_d86097c742_b_d.jpg)
